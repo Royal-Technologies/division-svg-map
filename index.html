@@ -210,6 +210,36 @@ version="1.1">
         <div class="tt-sub" id="tt-sub"></div>
     </div>
 
+    <section class="container docs-section" id="docs">
+        <div class="docs-header">
+            <h2>Documentation &amp; Usage</h2>
+            <p>How to embed, style, and interact with the Bangladesh Division SVG Map in your own projects.</p>
+        </div>
+        <div class="docs-grid">
+            <div class="doc-card">
+                <h3>1. Download &amp; Embed</h3>
+                <p>Click <strong>Download SVG</strong> in the top bar to save the clean vector file, then embed it inline inside your HTML page.</p>
+                <pre class="code-box"><code>&lt;div class="bddivisionmap"&gt;
+  &lt;!-- Paste bangladesh-divisions-map.svg here --&gt;
+&lt;/div&gt;</code></pre>
+                <button type="button" class="copy-code-btn" data-copy="embed">Copy Snippet</button>
+            </div>
+            <div class="doc-card">
+                <h3>2. Customize Division Colors</h3>
+                <p>Each division group uses its ID (<code>#Dhaka</code>, <code>#Chittagong</code>, <code>#Rajshahi</code>, <code>#Khulna</code>, <code>#Rangpur</code>, <code>#Sylhet</code>, <code>#Mymensingh</code>, <code>#Barisal</code>).</p>
+                <pre class="code-box"><code>#Dhaka path      { fill: #4f46e5; }
+#Chittagong path { fill: #db2777; }
+#Rajshahi path   { fill: #e11d48; }
+#Khulna path     { fill: #475569; }
+#Rangpur path    { fill: #0d9488; }
+#Sylhet path     { fill: #0891b2; }
+#Mymensingh path { fill: #d97706; }
+#Barisal path    { fill: #16a34a; }</code></pre>
+                <button type="button" class="copy-code-btn" data-copy="colors">Copy CSS</button>
+            </div>
+        </div>
+    </section>
+
     <footer class="site-footer">
         <div class="container">
             <p>Developed by <a href="https://www.royaltechbd.com/" target="_blank" rel="noopener noreferrer">Royal Technologies</a> &bull; Open Source on <a href="https://github.com/Royal-Technologies/division-svg-map" target="_blank" rel="noopener noreferrer">GitHub</a></p>

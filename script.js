@@ -238,5 +238,21 @@
         URL.revokeObjectURL(url);
     });
 
+    document.querySelectorAll('.copy-code-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const code = btn.previousElementSibling.textContent;
+            if (!navigator.clipboard) return;
+            navigator.clipboard.writeText(code).then(() => {
+                const orig = btn.textContent;
+                btn.textContent = 'Copied!';
+                btn.classList.add('copied');
+                setTimeout(() => {
+                    btn.textContent = orig;
+                    btn.classList.remove('copied');
+                }, 1600);
+            });
+        });
+    });
+
     renderDetail('Dhaka');
 })();
